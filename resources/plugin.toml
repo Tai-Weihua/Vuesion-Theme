@@ -1,0 +1,17 @@
+# Vuesion Theme for OpenIDEA.
+# A theme plugin is data only: no `wasm`, no capabilities, nothing to compile.
+id = "tai-weihua.vuesion-theme"
+name = "Vuesion Theme"
+version = "1.0.0"
+description = "Vuesion theme and colour scheme for OpenIDEA."
+authors = ["Tai-Weihua"]
+homepage = "https://github.com/Tai-Weihua/Vuesion-Theme"
+license = "MIT"
+categories = ["themes"]
+icon = "icon.svg"
+engines.openidea = "^1.2"
+change-notes = "1.0.0 — Vuesion UI theme and editor colour scheme for OpenIDEA."
+
+[[contributes.themes]]
+path = "themes/vuesion.theme.json"
+editor-scheme = "themes/vuesion.scheme.json"
